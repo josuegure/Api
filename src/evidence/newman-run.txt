@@ -1,0 +1,43 @@
+newman
+
+Api2
+
+→ IncicioSesion
+  POST http://localhost:8081/api/inicioSesion [200 OK, 110B, 78ms]
+
+→ EliminarCorreo
+  DELETE http://localhost:8081/api/eliminar/4 [404 Not Found, 110B, 10ms]
+
+→ TC08
+  PUT http://localhost: [errored]
+     connect ECONNREFUSED 127.0.0.1:80
+
+→ EnviarCorreo
+  POST http://localhost:8081/api/enviarCorreo [200 OK, 154B, 8ms]
+
+┌─────────────────────────┬──────────────────┬──────────────────┐
+│                         │         executed │           failed │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              iterations │                1 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│                requests │                4 │                1 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│            test-scripts │                0 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│      prerequest-scripts │                0 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              assertions │                0 │                0 │
+├─────────────────────────┴──────────────────┴──────────────────┤
+│ total run duration: 314ms                                     │
+├───────────────────────────────────────────────────────────────┤
+│ total data received: 154B (approx)                            │
+├───────────────────────────────────────────────────────────────┤
+│ average response time: 35ms [min: 8ms, max: 78ms, s.d.: 33ms] │
+└───────────────────────────────────────────────────────────────┘
+
+[31m  # [39m[31m failure [39m[31m detail                            [39m
+[90m    [39m[90m         [39m[90m                                   [39m
+ 1.  Error                                      
+              connect ECONNREFUSED 127.0.0.1:80 
+              at request                        
+              inside ""                         
